@@ -1,0 +1,12 @@
+Josh,Manager1,Manager1,09386766012,Branch Manager,Branch1
+Mars,Payment1,Payment1,09386766012,Take Orders,Branch1
+Acer,Inventory1,Inventory1,09386766012,Inventory,Branch1
+Oppo,Delivery1,Delivery1,09386766012,Delivery,Branch1
+Buldak,Manager2,Manager2,09386766012,Branch Manager,Branch 2 
+Ballpen,Payment2,Payment2,09386766012,Take Orders,Branch 2 
+Bracelet,Delivery2,Delivery2,09386766012,Delivery,Branch 2 
+Intel,Inventory2,Inventory2,09386676012,Inventory,Branch 2 
+Control,Manager3,Manager3,09386766012,Branch Manager,Branch 3
+Iphone,Payment3,Payment3,09386766012,Take Orders,Branch 3
+Vision,Inventory3,Inventory3,09386766012,Take Orders,Branch1
+Safety,Delivery3,Delivery3,09386766012,Delivery,Branch 3

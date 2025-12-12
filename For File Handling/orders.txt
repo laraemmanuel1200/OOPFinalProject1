@@ -1,0 +1,5 @@
+4414d944|Customer1|Branch1|Wilkins 5 gal|5|25.00|125.00|Pagsabungan|Ready to Deliver|2025-11-21 07:02:48
+3af76240|Customer1|Branch1|Summit 500ml|5|15.30|76.50|Cit-u|Ready to Deliver|2025-11-21 08:32:46
+6072b8bc|Customer1|Branch 2 |Nature Spring 2.5 L|5|30.00|150.00|Pagsabungan|Ready to Deliver|2025-11-21 09:12:48
+a6b3ff57|Customer1|Branch 3|Drinking Water 5 gal|10|25.00|250.00|Pagsabungan|Ready to Deliver|2025-11-21 09:13:11
+18d28ac9|Customer1|Branch 2 |Purified Water 5 gal|10|30.20|302.00|Amoa|Ready to Deliver|2025-11-21 09:33:06

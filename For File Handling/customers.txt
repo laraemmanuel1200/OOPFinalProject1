@@ -1,0 +1,4 @@
+Daniel|Customer1|Customer1|09386766012|5|Cit-u|1096.50
+Jachinest|Customer2|Customer2|09386766012|0|Mandaue City|0
+Jonny|Customer3|Customer3|09386766012|0|Cebu City|0
+Emmanuel|Ako|Ako1|09386766012|0|Pagsabungan|0

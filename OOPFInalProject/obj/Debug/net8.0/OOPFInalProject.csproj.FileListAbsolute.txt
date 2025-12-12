@@ -1,0 +1,14 @@
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\bin\Debug\net8.0\OOPFInalProject.exe
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\bin\Debug\net8.0\OOPFInalProject.deps.json
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\bin\Debug\net8.0\OOPFInalProject.runtimeconfig.json
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\bin\Debug\net8.0\OOPFInalProject.dll
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\bin\Debug\net8.0\OOPFInalProject.pdb
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.AssemblyInfoInputs.cache
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.AssemblyInfo.cs
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.csproj.CoreCompileInputs.cache
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.dll
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\refint\OOPFInalProject.dll
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.pdb
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\OOPFInalProject.genruntimeconfig.cache
+C:\Users\Emmanuel\source\repos\OOPFinalProject\OOPFInalProject\OOPFInalProject\obj\Debug\net8.0\ref\OOPFInalProject.dll
